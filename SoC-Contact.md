@@ -4,7 +4,7 @@ How to get in touch with us:
 We will use Slack for live communication between mentors & students. Invitation process TBA.
 
 #### Meta
-Register an account on [meta.discourse.org](https://meta.discourse.org/). (If we get accepted for GSoC 2016 we will set up a dedicated GSoC category and an introductions topic for students to make their interest in Discourse known.)
+Register an account on [meta.discourse.org](https://meta.discourse.org/). (If we get accepted for GSoC 2017 we will set up a dedicated GSoC category and an introductions topic for students to make their interest in Discourse known.)
 
 #### Email
 
