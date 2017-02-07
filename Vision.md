@@ -1,1 +1,0 @@
-The **Vision** or **"Mission Statement"** of the Discourse project is located in the **[README.MD](https://github.com/discourse/core/blob/master/README.md)**.
