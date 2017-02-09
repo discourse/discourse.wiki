@@ -15,7 +15,7 @@ Discourse is a 100% open source discussion platform built for the next decade of
 
 ## Integration with OpenCollective
 
-OpenCollective is a service that enables open source projects to receive regular donations from their fans, users or companies that want to sponsor development. Essentially a "Patreon for Open Source". Discourse already has an official plugin for Patreon, so there's already a great example project to learn from.
+[OpenCollective](https://opencollective.com/) is a service that enables open source projects to receive regular donations from their fans, users or companies that want to sponsor development. Essentially a "Patreon for Open Source". Discourse already has an official plugin for Patreon, so there's already a great example project to learn from.
 
 #### Specs
 
