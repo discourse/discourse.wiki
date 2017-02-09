@@ -36,9 +36,19 @@ Discourse is a 100% open source discussion platform built for the next decade of
 - https://meta.discourse.org/t/is-there-some-sort-of-plugin-for-patreon-contributors/42389
 - https://github.com/OpenCollective/opencollective-api
 
+## Multiple email addresses on one account
+
+WIP
+
+#### Further reading
+
+https://meta.discourse.org/t/two-emails-for-one-user/16328
+
 ## Gitter integration
 
 Like our Slack plugin.
+
+WIP
 
 ## Convert GIFs to MP4/WebP
 
