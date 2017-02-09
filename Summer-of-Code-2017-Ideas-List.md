@@ -46,9 +46,38 @@ https://meta.discourse.org/t/two-emails-for-one-user/16328
 
 ## Gitter integration
 
-Like our Slack plugin.
+Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
 
-WIP
+https://meta.discourse.org/t/the-official-discourse-slack-plugin/51412
+
+## Post Slack transcript to Discourse
+
+Continuation of https://github.com/discourse/discourse-slack-official
+
+### Summary
+
+Take a snapshot of a discussion in Slack and post it as a topic in Discourse. The output should be a cleanly formatted chat transcript. The average snapshot would be between 5-100 messages long. Also see ["Wisemonk - a Slack bot to move discussions from Slack to Discourse"](https://medium.dgraph.io/wisemonk-a-slackbot-to-move-discussions-from-slack-to-discourse-22a53ddce78f).
+
+_Use Discourse as your "long term memory" for Slack conversations worth remembering._
+
+#### Specs
+
+1. Type a command like `/topic last:50 category:staff` in Slack.
+2. @system (or other designated user) create a new topic in the #staff category. This topic will contain your 50 last Slack messages (in plaintext or minimal Markdown).
+
+**Stretch goals**
+
+- Set custom timegap for the snapshot: `from:15:35-16:10` (might be tricky due to timezone differences)
+- Ignore messages from selected users in snapshot: `ignore:bob,sara`
+- Post as the user who issues the command via Slack
+- Open pre-filled topic in browser instead of posting directly
+- A graphical interface for posting snapshots. Might be possible to do something using [Slack Buttons](https://api.slack.com/docs/message-buttons).
+
+
+#### Further reading
+
+- https://meta.discourse.org/t/the-official-discourse-slack-plugin/51412
+- https://meta.discourse.org/t/configuring-slack-for-discourse-slack-plugin/52990
 
 ## Convert GIFs to MP4/WebP
 
