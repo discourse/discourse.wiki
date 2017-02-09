@@ -139,3 +139,9 @@ https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filter
 
 - https://meta.discourse.org/t/babble-a-chat-plugin/31753 (plugin discussion)
 - https://github.com/gdpelican/babble/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+Friendly%22 (GSoC-friendly issues on GitHub)
+
+## Common event system for chatrooms
+
+Ideally we'd have a set of plugins for various chatrooms, like discourse-hipchat, discourse-slack, etc, that would all expose the same event system.
+
+Then we could do code like DiscourseEvent.trigger(:notify_chat, "some chatroom text") and have it work regardless of your chat software.
