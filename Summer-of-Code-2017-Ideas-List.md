@@ -13,6 +13,33 @@ Discourse is a 100% open source discussion platform built for the next decade of
 
 # Summer of Code Project Ideas
 
+## Integration with OpenCollective
+
+OpenCollective is a service that enables open source projects to receive regular donations from their fans, users or companies that want to sponsor development. Essentially a "Patreon for Open Source". Discourse already has an official plugin for Patreon, so there's already a great example project to learn from.
+
+#### Specs
+
+- Research OpenCollective API and explore its possibilities
+- Integrate OpenCollective with Discourse groups, matching emails
+- Grant custom Discourse badge/title to OpenCollective supporters
+- Display OpenCollective info in profiles
+
+**Stretch goals:**
+
+- Could we continuously sync up OpenCollective accounts against a usergroup? (which could have access to VIP categories and things like that).
+- Would it be possible to separate supporters into multiple groups, based on the amount they're contributing every month?
+
+
+#### Further reading
+
+- https://meta.discourse.org/t/discourse-patreon-login/44366
+- https://meta.discourse.org/t/is-there-some-sort-of-plugin-for-patreon-contributors/42389
+- https://github.com/OpenCollective/opencollective-api
+
+## Gitter integration
+
+Like our Slack plugin.
+
 ## Convert GIFs to MP4/WebP
 
 GIFs can be extremely bandwidth intensive. This could be mitigated by building a lightweight service that converts GIFs to the .mp4 or .webp (for supported browsers) format.
