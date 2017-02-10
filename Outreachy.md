@@ -47,6 +47,10 @@ In order to make your application stronger, here are a few things you could cons
 
 Also include information or link on your merged patch (which is a requirement to be considered for the internship). Please be available and responsive throughout the application period so we can work with you on improving your application.
 
+### Starter Issues
+
+We maintain a list of ["pr-welcome"](https://meta.discourse.org/tags/pr-welcome) topics. Among these, we've also fleshed out a few beginner friendly issues (TBA).
+
 ## Where to ask questions
 
 The [meta.discourse.org](https://meta.discourse.org) community is very friendly and knowledgeable place, so have at it!
