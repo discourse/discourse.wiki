@@ -12,12 +12,6 @@ Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
 Go [here](https://www.discourse.org/faq/).
 
-## Why is Discourse participating in Outreachy?
-
-As a remote company, [we hire almost exclusively on merit and culture fit](https://blog.codinghorror.com/we-hire-the-best-just-like-everyone-else/). Most of our hires come from our own open source community, meaning: we hire any abstract avatar that does great work. We’ll usually have our eyes on a candidate long before we know their age, nationality or gender. Yet, although we’ve achieved great diversity in our community, women are still severely underrepresented.
-
-This is an issue we’re addressing on multiple fronts, both as a company and an open source project. Outreachy is one of many initiatives we’re putting in motion to reverse this negative trend.
-
 ## Recommended reading before applying
 
 Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working together, the sooner we can get on the same page the better!
