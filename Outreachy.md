@@ -24,7 +24,7 @@ Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working 
  - [How to start building stuff for Discourse as a newbie](https://meta.discourse.org/t/how-to-start-building-stuff-for-discourse-if-youre-newbie-like-myself/45954)
  - [Beginner's guide to creating Discourse plugins](https://meta.discourse.org/t/beginners-guide-to-creating-discourse-plugins/30515)
 
-In short, just start hacking on small things that you find interesting, and ask questions in #dev when you get *really* stuck ;)
+In short, just start hacking on small things that you find interesting, and feel free to ask any questions in [#dev](https://meta.discourse.org/c/dev)
 
 ## Schedule
 
