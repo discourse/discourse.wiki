@@ -152,6 +152,15 @@ https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filter
 
 - https://meta.discourse.org/t/discourse-translator/32630 (plugin discussion)
 
+## "Make your own" with #pr-welcome
+
+We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tags/pr-welcome) tag. Most of these tasks are not big enough on their own to merit a 3 month project, but with a combination of these tasks you'll have a stacked TODO-list in no time.
+
+- Find tasks that match your interests and skill set. Try look for tasks that are related somehow, e.g. tasks that have to do with [groups](https://meta.discourse.org/search?q=%23pr-welcome%20group).
+- Collect a bundle of tasks that you'll have a high chance of completing within 3 months.
+- Add a few more tasks as stretch goals.
+- Not all pr-welcome tasks are properly specced out. Make sure you use your preparation period to ask questions about your selected tasks until each task is properly specified.
+
 
 ## Common event system for chatrooms
 
