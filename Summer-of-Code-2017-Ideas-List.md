@@ -136,21 +136,31 @@ On some forums with a large variety of content, users will be most interested in
 
 https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
 
-## Improving Discourse Translator++ Plugin
+## Passwordless signing via email link
+
+Our current "forgot password" flow goes:
+
+1. press "forgot password" button on login page
+2. press "submit" button
+3. get email
+4. **create new password**
+5. log in
+
+The feature here is essentially about offering an alternative signin method where the **(4) create new password** step is made redundant.
 
 #### Specs
 
-- Allow admin to set quota and disable translation once quota has been exceeded.
-- Google Translate Adapter
-- Disable translation for private messages
-- Make translations editable by mods
-- Detect language so that we don't show the translation button when it is the same locale.
-- `Translated from #{language}` should be localized too.
-- Address remaining errors in sidekiq
+- In the "Forgot password" modal, next to "Reset password" add "Log in with email" button.
+<img src="https://discourse-meta.s3-us-west-1.amazonaws.com/original/3X/0/c/0c88c801b18afe2d751bc92c2cdab03b3ec45879.png" width="690" height="234">
+
+ - When "Log in with email" is used, you get an email with a short-lived link that'll log you in directly.
+
+- Optional: Enabling `enable email logins` adds a "Log in with email" button alongside the social logins.
+<img src="https://discourse-meta.s3-us-west-1.amazonaws.com/original/3X/d/0/d06b2eb303273650a2e884171cf510ec25000546.png" width="690" height="346">
 
 #### Further Reading
 
-- https://meta.discourse.org/t/discourse-translator/32630 (plugin discussion)
+- https://meta.discourse.org/t/passwordless-signin-via-email-link/57569/
 
 ## "Make your own" with #pr-welcome
 
