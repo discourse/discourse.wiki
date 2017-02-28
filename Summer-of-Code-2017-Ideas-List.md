@@ -114,6 +114,22 @@ On some forums with a large variety of content, users will be most interested in
 
 https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
 
+## Common event system for chatrooms
+
+Ideally we'd have a set of plugins for various chatrooms, like discourse-hipchat, discourse-slack, etc, that would all expose the same event system.
+
+Then we could do code like DiscourseEvent.trigger(:notify_chat, "some chatroom text") and have it work regardless of your chat software.
+
+**This idea needs a proper spec. If you're interested in pursuing this idea, ask @eviltrout on Meta for more information.**
+
+## Mute user's posts
+
+Discourse already supports muting users, but it will only prevent them from sending you PMs. An extended version of muting would add an option to hide a muted users post from view.
+
+#### Further reading
+
+- https://meta.discourse.org/t/ability-to-block-or-mute-another-user/6001
+
 ## "Make your own" with #pr-welcome
 
 We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tags/pr-welcome) tag. Most of these tasks are not big enough on their own to merit a 3 month project, but with a combination of these tasks you'll have a stacked TODO-list in no time.
@@ -123,9 +139,26 @@ We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tag
 - Add a few more tasks as stretch goals.
 - Not all pr-welcome tasks are properly specced out. Make sure you use your preparation period to ask questions about your selected tasks until each task is properly specified.
 
+Some examples below. Do note that 
 
-## Common event system for chatrooms
+## User Data Bundle
 
-Ideally we'd have a set of plugins for various chatrooms, like discourse-hipchat, discourse-slack, etc, that would all expose the same event system.
+Tasks that involve authentication and user data.
 
-Then we could do code like DiscourseEvent.trigger(:notify_chat, "some chatroom text") and have it work regardless of your chat software.
+- https://meta.discourse.org/t/reddit-oauth-api-support/21939 (good warmup task)
+- https://meta.discourse.org/t/how-to-add-stackoverflow-login/54201 (good warmup task)
+- https://meta.discourse.org/t/passwordless-signin-via-email-link/57569/5
+- https://meta.discourse.org/t/import-github-image-as-profile-image-when-authenticating-with-github/49132
+- https://meta.discourse.org/t/api-can-i-authenticate-without-putting-the-key-in-the-url/29425
+- https://meta.discourse.org/t/override-profile-background-via-sso/41921
+- https://meta.discourse.org/t/tracking-signups-from-referral/56911
+
+## UX Bundle
+
+Tasks that involve a lot of user experience work, and will benefit from some prior UX experience as some tasks require further specification.
+
+- https://meta.discourse.org/t/search-bar-disappears-on-ipad-in-long-topics/55583 (good warmup task)
+- https://meta.discourse.org/t/warn-staff-when-action-will-override-site-restriction/57521
+- https://meta.discourse.org/t/quick-access-to-bookmarks-and-messages-on-user-menu/32787
+- https://meta.discourse.org/t/onebox-for-forum-categories/55455
+- https://meta.discourse.org/t/menu-toggle-for-different-reply-modes/58133
