@@ -13,6 +13,7 @@ Discourse is a 100% open source discussion platform built for the next decade of
 
 # Summer of Code Project Ideas
 
+
 ## Integration with OpenCollective
 
 [OpenCollective](https://opencollective.com/) is a service that enables open source projects to receive regular donations from their fans, users or companies that want to sponsor development. Essentially a "Patreon for Open Source". Discourse already has an official plugin for Patreon, so there's already a great example project to learn from.
@@ -35,6 +36,7 @@ Discourse is a 100% open source discussion platform built for the next decade of
 - https://meta.discourse.org/t/discourse-patreon-login/44366
 - https://meta.discourse.org/t/is-there-some-sort-of-plugin-for-patreon-contributors/42389
 - https://github.com/OpenCollective/opencollective-api
+
 
 ## Multiple email addresses on one account
 
@@ -60,30 +62,6 @@ Discourse's email integration provides users with the option to post and reply v
 Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
 
 https://meta.discourse.org/t/the-official-discourse-slack-plugin/51412
-
-## Post Slack transcript to Discourse
-
-Continuation of https://github.com/discourse/discourse-slack-official
-
-### Summary
-
-Take a snapshot of a discussion in Slack and post it as a topic in Discourse. The output should be a cleanly formatted chat transcript. The average snapshot would be between 5-100 messages long. Also see ["Wisemonk - a Slack bot to move discussions from Slack to Discourse"](https://medium.dgraph.io/wisemonk-a-slackbot-to-move-discussions-from-slack-to-discourse-22a53ddce78f).
-
-_Use Discourse as your "long term memory" for Slack conversations worth remembering._
-
-#### Specs
-
-1. Type a command like `/topic last:50 category:staff` in Slack.
-2. @system (or other designated user) create a new topic in the #staff category. This topic will contain your 50 last Slack messages (in plaintext or minimal Markdown).
-
-**Stretch goals**
-
-- Set custom timegap for the snapshot: `from:15:35-16:10` (might be tricky due to timezone differences)
-- Ignore messages from selected users in snapshot: `ignore:bob,sara`
-- Post as the user who issues the command via Slack
-- Open pre-filled topic in browser instead of posting directly
-- A graphical interface for posting snapshots. Might be possible to do something using [Slack Buttons](https://api.slack.com/docs/message-buttons).
-
 
 #### Further reading
 
@@ -135,32 +113,6 @@ On some forums with a large variety of content, users will be most interested in
 #### Specs
 
 https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
-
-## Passwordless signing via email link
-
-Our current "forgot password" flow goes:
-
-1. press "forgot password" button on login page
-2. press "submit" button
-3. get email
-4. **create new password**
-5. log in
-
-The feature here is essentially about offering an alternative signin method where the **(4) create new password** step is made redundant.
-
-#### Specs
-
-- In the "Forgot password" modal, next to "Reset password" add "Log in with email" button.
-<img src="https://discourse-meta.s3-us-west-1.amazonaws.com/original/3X/0/c/0c88c801b18afe2d751bc92c2cdab03b3ec45879.png" width="690" height="234">
-
- - When "Log in with email" is used, you get an email with a short-lived link that'll log you in directly.
-
-- Optional: Enabling `enable email logins` adds a "Log in with email" button alongside the social logins.
-<img src="https://discourse-meta.s3-us-west-1.amazonaws.com/original/3X/d/0/d06b2eb303273650a2e884171cf510ec25000546.png" width="690" height="346">
-
-#### Further Reading
-
-- https://meta.discourse.org/t/passwordless-signin-via-email-link/57569/
 
 ## "Make your own" with #pr-welcome
 
