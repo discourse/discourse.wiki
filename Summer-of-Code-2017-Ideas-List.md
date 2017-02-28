@@ -139,7 +139,7 @@ We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tag
 - Add a few more tasks as stretch goals.
 - Not all pr-welcome tasks are properly specced out. Make sure you use your preparation period to ask questions about your selected tasks until each task is properly specified.
 
-Some examples below. Do note that 
+Some examples below.
 
 ## User Data Bundle
 
