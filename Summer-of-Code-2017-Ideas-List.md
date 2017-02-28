@@ -128,7 +128,7 @@ Discourse already supports muting users, but it will only prevent them from send
 
 #### Further reading
 
-- https://meta.discourse.org/t/ability-to-block-or-mute-another-user/6001
+- https://meta.discourse.org/t/ability-to-block-or-mute-another-user/6001 Start a new topic to discuss this further.
 
 ## "Make your own" with #pr-welcome
 
@@ -162,3 +162,21 @@ Tasks that involve a lot of user experience work, and will benefit from some pri
 - https://meta.discourse.org/t/quick-access-to-bookmarks-and-messages-on-user-menu/32787
 - https://meta.discourse.org/t/onebox-for-forum-categories/55455
 - https://meta.discourse.org/t/menu-toggle-for-different-reply-modes/58133
+
+## Email Bundle
+
+Anything that touches on email.
+
+- https://meta.discourse.org/t/should-always-receive-email-notification-of-pms/51291
+- https://meta.discourse.org/t/possibility-to-configure-sitesetting-notification-email-from-env-variable/50087
+- https://meta.discourse.org/t/hide-reply-button-in-emails-if-you-dont-have-permission/44211
+- https://meta.discourse.org/t/duplicate-mails-when-to-ing-two-email-addresses/45090
+
+## Search Bundle
+
+Search all the things.
+
+- https://meta.discourse.org/t/search-via-api-results/14645
+- https://meta.discourse.org/t/allow-to-order-search-results-by-the-topic-creation-date/38544
+- https://meta.discourse.org/t/feature-request-add-includes-image-to-the-advanced-search-options/54103
+- https://meta.discourse.org/t/does-multiple-tag-search-support-and-vs-or/56041
