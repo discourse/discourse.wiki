@@ -30,6 +30,7 @@ Discourse is a 100% open source discussion platform built for the next decade of
 - Could we continuously sync up OpenCollective accounts against a usergroup? (which could have access to VIP categories and things like that).
 - Would it be possible to separate supporters into multiple groups, based on the amount they're contributing every month?
 
+**Discuss:** Open a new topic to start discussing this project!
 
 #### Further reading
 
@@ -52,16 +53,13 @@ Discourse's email integration provides users with the option to post and reply v
 
 - Send a reply to an alternate address the first time it is used, informing the user their message will be treated as if it came from their primary email address and any notifications will be directed only to their primary email.
 
-#### Further reading
-
-- https://meta.discourse.org/t/two-emails-for-one-user/16328
-
+**Discuss here:** https://meta.discourse.org/t/two-emails-for-one-user/16328
 
 ## Gitter integration
 
 Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
 
-https://meta.discourse.org/t/the-official-discourse-slack-plugin/51412
+**Discuss here:** https://meta.discourse.org/t/gitter-post-notifications-to-chat-post-transcripts-to-forum/51247
 
 #### Further reading
 
@@ -78,9 +76,10 @@ GIFs can be extremely bandwidth intensive. This could be mitigated by building a
 - Convert GIF to MP4
 - Put the MP4 file in front of the GIF in the rendered post.
 
+**Discuss here:** - https://meta.discourse.org/t/plugin-idea-image-optimization-with-webp/36470/2
+
 #### Further Reading
 
-- https://meta.discourse.org/t/plugin-idea-image-optimization-with-webp/36470/2?u=erlend_sh (unofficial feature discussion)
 - http://blog.imgur.com/2014/10/09/introducing-gifv/ (prior art)
 - http://cloudinary.com/blog/reduce_size_of_animated_gifs_automatically_convert_to_webm_and_mp4 (prior art)
 
@@ -101,9 +100,10 @@ To view all replies, you simply click the "Show all posts" button.
 - Feature is only accessible to Trust Level N and above.
 - Enabled per-category
 
+**Discuss here:** https://meta.discourse.org/t/plugin-manually-curated-topic-summaries/39477 (spec)
+
 #### Further Reading
 
-- https://meta.discourse.org/t/plugin-manually-curated-topic-summaries/39477 (spec)
 - https://meta.discourse.org/t/plugin-idea-thread-updates/7973 (related feature discussion)
 
 ## Topic list tabs for user-customizeable saved filters
@@ -112,7 +112,7 @@ On some forums with a large variety of content, users will be most interested in
 
 #### Specs
 
-https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
+**Discuss here:** https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
 
 ## Common event system for chatrooms
 
@@ -135,6 +135,7 @@ Discourse already supports muting users, but it will only prevent them from send
 We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tags/pr-welcome) tag. Most of these tasks are not big enough on their own to merit a 3 month project, but with a combination of these tasks you'll have a stacked TODO-list in no time.
 
 - Find tasks that match your interests and skill set. Try look for tasks that are related somehow, e.g. tasks that have to do with [groups](https://meta.discourse.org/search?q=%23pr-welcome%20group).
+- Ask follow-up questions in the topics of the various tasks to get a clear understanding of the problem at hand.
 - Collect a bundle of tasks that you'll have a high chance of completing within 3 months.
 - Add a few more tasks as stretch goals.
 - Not all pr-welcome tasks are properly specced out. Make sure you use your preparation period to ask questions about your selected tasks until each task is properly specified.
