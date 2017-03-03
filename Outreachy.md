@@ -47,7 +47,13 @@ In order to make your application stronger, here are a few things you could cons
 
 Also include information or link on your merged patch (which is a requirement to be considered for the internship). Please be available and responsive throughout the application period so we can work with you on improving your application.
 
-### Starter Issues
+### Applying to GSoC
+
+All Outreachy applicants who are also students are encouraged to apply for GSoC as well. More information here:
+
+https://wiki.gnome.org/Outreachy/#Is_Google_Summer_of_Code_right_for_you.3F
+
+## Starter Issues
 
 We maintain a list of ["pr-welcome"](https://meta.discourse.org/tags/pr-welcome) topics. Among these, we've also fleshed out a few beginner friendly issues (TBA).
 
