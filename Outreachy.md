@@ -55,7 +55,7 @@ https://wiki.gnome.org/Outreachy/#Is_Google_Summer_of_Code_right_for_you.3F
 
 ## Starter Issues
 
-We maintain a list of ["pr-welcome"](https://meta.discourse.org/tags/pr-welcome) topics. Among these, we've also fleshed out a few beginner friendly issues (TBA).
+We maintain a list of ["pr-welcome"](https://meta.discourse.org/tags/pr-welcome) topics. Among these, we've also fleshed out a few beginner friendly issues, tagged [#starter-task](https://meta.discourse.org/tags/starter-task).
 
 ## Where to ask questions
 
