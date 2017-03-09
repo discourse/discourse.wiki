@@ -32,6 +32,8 @@ Discourse is a 100% open source discussion platform built for the next decade of
 
 **Discuss:** Open a new topic to start discussing this project!
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 #### Further reading
 
 - https://meta.discourse.org/t/discourse-patreon-login/44366
@@ -55,11 +57,15 @@ Discourse's email integration provides users with the option to post and reply v
 
 **Discuss here:** https://meta.discourse.org/t/two-emails-for-one-user/16328
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 ## Gitter integration
 
 Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
 
 **Discuss here:** https://meta.discourse.org/t/gitter-post-notifications-to-chat-post-transcripts-to-forum/51247
+
+For a private conversation with mentors, send an email to team@discourse.org.
 
 #### Further reading
 
@@ -77,6 +83,8 @@ GIFs can be extremely bandwidth intensive. This could be mitigated by building a
 - Put the MP4 file in front of the GIF in the rendered post.
 
 **Discuss here:** - https://meta.discourse.org/t/plugin-idea-image-optimization-with-webp/36470/2
+
+For a private conversation with mentors, send an email to team@discourse.org.
 
 #### Further Reading
 
@@ -102,6 +110,8 @@ To view all replies, you simply click the "Show all posts" button.
 
 **Discuss here:** https://meta.discourse.org/t/plugin-manually-curated-topic-summaries/39477 (spec)
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 #### Further Reading
 
 - https://meta.discourse.org/t/plugin-idea-thread-updates/7973 (related feature discussion)
@@ -113,6 +123,8 @@ On some forums with a large variety of content, users will be most interested in
 #### Specs
 
 **Discuss here:** https://meta.discourse.org/t/topic-list-tabs-for-user-customizeable-saved-filters/40953
+
+For a private conversation with mentors, send an email to team@discourse.org.
 
 ## Common event system for chatrooms
 
@@ -126,6 +138,8 @@ Then we could do code like DiscourseEvent.trigger(:notify_chat, "some chatroom t
 
 Discourse already supports muting users, but it will only prevent them from sending you PMs. An extended version of muting would add an option to hide a muted users post from view.
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 #### Further reading
 
 - https://meta.discourse.org/t/ability-to-block-or-mute-another-user/6001 Start a new topic to discuss this further.
@@ -133,6 +147,8 @@ Discourse already supports muting users, but it will only prevent them from send
 ## "Make your own" with #pr-welcome
 
 We have 100+ topics marked with the [#pr-welcome](https://meta.discourse.org/tags/pr-welcome) tag. Most of these tasks are not big enough on their own to merit a 3 month project, but with a combination of these tasks you'll have a stacked TODO-list in no time.
+
+For a private conversation with mentors, send an email to team@discourse.org.
 
 - Find tasks that match your interests and skill set. Try look for tasks that are related somehow, e.g. tasks that have to do with [groups](https://meta.discourse.org/search?q=%23pr-welcome%20group).
 - Ask follow-up questions in the topics of the various tasks to get a clear understanding of the problem at hand.
@@ -154,6 +170,8 @@ Tasks that involve authentication and user data.
 - https://meta.discourse.org/t/override-profile-background-via-sso/41921
 - https://meta.discourse.org/t/tracking-signups-from-referral/56911
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 ## UX Bundle
 
 Tasks that involve a lot of user experience work, and will benefit from some prior UX experience as some tasks require further specification.
@@ -165,6 +183,8 @@ Tasks that involve a lot of user experience work, and will benefit from some pri
 - https://meta.discourse.org/t/more-informative-onebox-for-forum-categories-and-tags/55455
 - https://meta.discourse.org/t/menu-toggle-for-different-reply-modes/58133
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 ## Email Bundle
 
 Anything that touches on email.
@@ -174,6 +194,8 @@ Anything that touches on email.
 - https://meta.discourse.org/t/hide-reply-button-in-emails-if-you-dont-have-permission/44211
 - https://meta.discourse.org/t/duplicate-mails-when-to-ing-two-email-addresses/45090
 
+For a private conversation with mentors, send an email to team@discourse.org.
+
 ## Search Bundle
 
 Search all the things.
@@ -182,3 +204,5 @@ Search all the things.
 - https://meta.discourse.org/t/allow-to-order-search-results-by-the-topic-creation-date/38544
 - https://meta.discourse.org/t/feature-request-add-includes-image-to-the-advanced-search-options/54103
 - https://meta.discourse.org/t/does-multiple-tag-search-support-and-vs-or/56041
+
+For a private conversation with mentors, send an email to team@discourse.org.
