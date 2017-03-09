@@ -177,7 +177,6 @@ For a private conversation with mentors, send an email to team@discourse.org.
 Tasks that involve a lot of user experience work, and will benefit from some prior UX experience as some tasks require further specification.
 
 - https://meta.discourse.org/t/search-bar-disappears-on-ipad-in-long-topics/55583 (good warmup task)
-- https://meta.discourse.org/t/show-disabled-delete-button-when-category-cant-be-deleted/58199 (good warmup task)
 - https://meta.discourse.org/t/warn-staff-when-action-will-override-site-restriction/57521
 - https://meta.discourse.org/t/quick-access-to-bookmarks-and-messages-on-user-menu/32787
 - https://meta.discourse.org/t/more-informative-onebox-for-forum-categories-and-tags/55455
