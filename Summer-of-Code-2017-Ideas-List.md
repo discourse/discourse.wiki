@@ -40,25 +40,6 @@ For a private conversation with mentors, send an email to team@discourse.org.
 - https://meta.discourse.org/t/is-there-some-sort-of-plugin-for-patreon-contributors/42389
 - https://github.com/OpenCollective/opencollective-api
 
-
-## Multiple email addresses on one account
-
-Discourse's email integration provides users with the option to post and reply via email. Currently, Discourse only allows one email per user; however, most people these days live with more than one email address. Messages are rejected when users post or reply from an account different from their email on record with Discourse, which can be frustrating and confusing for users. We would like to allow users to optionally add one or more alternate email addresses to their profile. When any message is received from an alternate email address, it would be treated as if it came from the user's primary email address.
-
-#### Specs
-
-1. Add alternate email addresses to user's account.
-2. Send email messages from alternate address, generating posts as if they had been received from their primary address.
-3. Do not accept an alternate email address if it is already in use as a primary or alternate email address for any user (each email address must be unique across all users).
-
-#### Stretch goals
-
-- Send a reply to an alternate address the first time it is used, informing the user their message will be treated as if it came from their primary email address and any notifications will be directed only to their primary email.
-
-**Discuss here:** https://meta.discourse.org/t/two-emails-for-one-user/16328
-
-For a private conversation with mentors, send an email to team@discourse.org.
-
 ## Gitter integration
 
 Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
