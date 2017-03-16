@@ -14,7 +14,7 @@ Discourse is a 100% open source discussion platform built for the next decade of
 # Summer of Code Project Ideas
 
 
-## Integration with OpenCollective
+## PLUGIN: Integration with OpenCollective
 
 [OpenCollective](https://opencollective.com/) is a service that enables open source projects to receive regular donations from their fans, users or companies that want to sponsor development. Essentially a "Patreon for Open Source". Discourse already has an official plugin for Patreon, so there's already a great example project to learn from.
 
@@ -40,7 +40,7 @@ For a private conversation with mentors, send an email to team@discourse.org.
 - https://meta.discourse.org/t/is-there-some-sort-of-plugin-for-patreon-contributors/42389
 - https://github.com/OpenCollective/opencollective-api
 
-## Gitter integration
+## PLUGIN: Gitter integration
 
 Announce new Discourse topics on your Gitter channel. Post to Discourse via Gitter.
 
@@ -53,7 +53,7 @@ For a private conversation with mentors, send an email to team@discourse.org.
 - https://meta.discourse.org/t/the-official-discourse-slack-plugin/51412
 - https://meta.discourse.org/t/configuring-slack-for-discourse-slack-plugin/52990
 
-## Convert GIFs to MP4/WebP
+## PLUGIN: Convert GIFs to MP4/WebP
 
 GIFs can be extremely bandwidth intensive. This could be mitigated by building a lightweight service that converts GIFs to the .mp4 or .webp (for supported browsers) format.
 
@@ -72,7 +72,7 @@ For a private conversation with mentors, send an email to team@discourse.org.
 - http://blog.imgur.com/2014/10/09/introducing-gifv/ (prior art)
 - http://cloudinary.com/blog/reduce_size_of_animated_gifs_automatically_convert_to_webm_and_mp4 (prior art)
 
-## Manually curated topic summaries
+## PLUGIN: Manually curated topic summaries
 
 Some topics, like a call-for-bug-reports or a new Howto, will receive a lot of replies that go stale shortly thereafter because the appropriate fixes/edits were applied as a response. When closing or marking as solved doesn't make sense, **the best solution to date is to delete these replies**. Topic summaries offer a less destructive solution.
 
@@ -97,7 +97,7 @@ For a private conversation with mentors, send an email to team@discourse.org.
 
 - https://meta.discourse.org/t/plugin-idea-thread-updates/7973 (related feature discussion)
 
-## Topic list tabs for user-customizeable saved filters
+## PLUGIN: Topic list tabs for user-customizeable saved filters
 
 On some forums with a large variety of content, users will be most interested in topics that fall into a subset of the categories or tags available. When this becomes the rule, rather than the exception, forum admins can configure the home page to be the category listing rather than the /latest page. But then users must choose which door to go down - and they may be interested in seeing a listing from multiple categories at once.
 
