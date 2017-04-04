@@ -18,4 +18,4 @@ Come to **PUTA DESIGN** to feel the professionalism and value that we bring to y
 
 Hotline: 0935.542.260 - 058. 3512 272 or email: putadesigns@gmail.com or [www.putadesign.vn](https://putadesign.vn)
 
-Ketword: [thiet ke web nha trang](https://putadesign.vn/dich-vu-web) | [seo web nha trang](https://putadesign.vn/dich-vu-seo)
+Keyword: [thiet ke web nha trang](https://putadesign.vn/dich-vu-web) | [seo web nha trang](https://putadesign.vn/dich-vu-seo)
