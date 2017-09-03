@@ -28,9 +28,10 @@ In short, just start hacking on small things that you find interesting, and feel
 
 ## Schedule
 
-The application process for the upcoming round opens on February 16, 2017 and application deadline is March 30. Internship dates will be May 30 to August 30.
-
-More info here: https://wiki.gnome.org/Outreachy/2017/MayAugust
+September 7 - application period opens
+October 23 - contributions and applications are due
+November 9 - interns announced
+December 5, 2017 to March 5, 2018 - internship period.
 
 ## How to apply and application tips
 
@@ -46,12 +47,6 @@ In order to make your application stronger, here are a few things you could cons
 - Your next choice of projects if your first choice is not available
 
 Also include information or link on your merged patch (which is a requirement to be considered for the internship). Please be available and responsive throughout the application period so we can work with you on improving your application.
-
-### Applying to GSoC
-
-All Outreachy applicants who are also students are encouraged to apply for GSoC as well. More information here:
-
-https://wiki.gnome.org/Outreachy/#Is_Google_Summer_of_Code_right_for_you.3F
 
 ## Starter Issues
 
