@@ -35,7 +35,7 @@ December 5, 2017 to March 5, 2018 - internship period.
 
 ## How to apply and application tips
 
-1. Familiarise yourself with our [Ideas List](https://github.com/discourse/discourse/wiki/Summer-of-Code-2017-Ideas-List) and and select an idea you like.
+1. Familiarise yourself with our [Ideas List](https://github.com/discourse/discourse/wiki/Winter-of-Code-2018-Ideas-List) and and select an idea you like.
 2. Read the [eligibility requirements](https://www.outreachy.org/apply/application-text/), then follow the application process as described:
 https://www.outreachy.org/apply/.
 
