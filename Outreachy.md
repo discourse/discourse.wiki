@@ -36,8 +36,8 @@ December 5, 2017 to March 5, 2018 - internship period.
 ## How to apply and application tips
 
 1. Familiarise yourself with our [Ideas List](https://github.com/discourse/discourse/wiki/Summer-of-Code-2017-Ideas-List) and and select an idea you like.
-2. Read the [Application Process guide](https://wiki.gnome.org/Outreachy#Application_Process), then follow the application process as described:
-https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application.
+2. Read the [eligibility requirements](https://www.outreachy.org/apply/application-text/), then follow the application process as described:
+https://www.outreachy.org/apply/.
 
 In order to make your application stronger, here are a few things you could consider including:
 
