@@ -28,10 +28,10 @@ In short, just start hacking on small things that you find interesting, and feel
 
 ## Schedule
 
-September 7 - application period opens
-October 23 - contributions and applications are due
-November 9 - interns announced
-December 5, 2017 to March 5, 2018 - internship period.
+- September 7 - application period opens
+- October 23 - contributions and applications are due
+- November 9 - interns announced
+- December 5, 2017 to March 5, 2018 - internship period.
 
 ## How to apply and application tips
 
