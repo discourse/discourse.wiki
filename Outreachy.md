@@ -10,7 +10,7 @@ Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
 ## About Discourse
 
-Go [here](https://www.discourse.org/faq/).
+Go [here](https://www.discourse.org/about).
 
 ## Recommended reading before applying
 
