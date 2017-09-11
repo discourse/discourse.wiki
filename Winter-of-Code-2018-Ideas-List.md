@@ -18,7 +18,7 @@ Discourse has a [catch-all chatroom integration](https://meta.discourse.org/t/ch
 
 #### Specs
 
-- Research viable new integrations: Stride, Basecamp Chat, Flock...
+- Research viable new integrations: Stride, Basecamp Chat, Flock, IRC Cloud...
 - Send notifications of new topics/posts in Discourse to chat
 - Make notifications settings configurable, e.g. only enable select categories.
 - Stretch: Slash commands
