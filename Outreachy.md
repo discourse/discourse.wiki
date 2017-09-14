@@ -4,7 +4,7 @@ Participants of Outreachy work with an open source organization (in our case Dis
 
 > Participation is open internationally to all women (cis and trans), trans men, and genderqueer people. Additionally, it's open to residents and nationals of the United States of any gender who are Black/African American, Hispanic/Latin@, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander.
 > 
-> Source: https://www.gnome.org/outreachy/
+> Source: https://www.outreachy.org/
 
 Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
