@@ -12,6 +12,18 @@ Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
 Go [here](https://www.discourse.org/about).
 
+## Requirements
+
+Although we have a whole list of ideas to choose between, we have two strong recommendations, which are also the best representation of our requirement for this internship. If you'd feel comfortable doing one of these (with plenty of guidance), don't hesitate to apply!
+
+### Ruby - New chat provider
+
+https://meta.discourse.org/t/adding-a-new-provider-to-discourse-chat-integration/68156
+
+### HTML & CSS - Custom theme
+
+https://meta.discourse.org/t/how-to-develop-custom-themes/60848
+
 ## Recommended reading before applying
 
 Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working together, the sooner we can get on the same page the better!
