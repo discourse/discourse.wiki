@@ -10,7 +10,7 @@ Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
 ## About Discourse
 
-Go [here](https://www.discourse.org/about).
+Discourse is an open source forum platform: "Civilized discussion for your community". For a more in-depth description, see our [about page](https://www.discourse.org/about).
 
 ## Requirements
 
