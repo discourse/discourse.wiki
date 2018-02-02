@@ -1,8 +1,8 @@
 # How to Apply
 
-Send your application starting March 14, 2016. Before you apply, review the following:
+Send your application starting March 27, 2018. Before you apply, review the following:
 
-*   **Can you join?** Check out [Google’s FAQ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) and see if you’re eligible for the GSoC. Also make careful note of the [GSoC timeline](https://developers.google.com/open-source/gsoc/timeline) in your calendar.
+*   **Can you join?** Check out [Google’s FAQ](https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation) and see if you’re eligible for the GSoC. Also make careful note of the [GSoC timeline](https://summerofcode.withgoogle.com/how-it-works/#timeline) in your calendar.
 
 *   **Are you joining for the right reasons?** Read “[Reasons why you shouldn’t hack on open source projects](http://blog.codecombat.com/reasons-why-you-shouldnt-hack-on-open-source-projects)” AND "[The ideal GSoC applicant](http://blog.discourse.org/2016/03/the-ideal-gsoc-applicant/)" carefully. If you’re not passionate about what we’re doing, the work will suffer.
 
