@@ -12,18 +12,6 @@ Furthermore, unlike GSoC, Outreachy is open to all ages, not just students.
 
 Discourse is an open source forum platform: "Civilized discussion for your community". For a more in-depth description, see our [about page](https://www.discourse.org/about).
 
-## Requirements
-
-Although we have a whole list of ideas to choose between, we have two strong recommendations, which are also the best representation of our requirement for this internship. If you'd feel comfortable doing one of these (with plenty of guidance), don't hesitate to apply!
-
-### Ruby - New chat provider
-
-https://meta.discourse.org/t/adding-a-new-provider-to-discourse-chat-integration/68156
-
-### HTML & CSS - Custom theme
-
-https://meta.discourse.org/t/how-to-develop-custom-themes/60848
-
 ## Recommended reading before applying
 
 Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working together, the sooner we can get on the same page the better!
@@ -37,6 +25,24 @@ Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working 
  - [Beginner's guide to creating Discourse plugins](https://meta.discourse.org/t/beginners-guide-to-creating-discourse-plugins/30515)
 
 In short, just start hacking on small things that you find interesting, and feel free to ask any questions in [#dev](https://meta.discourse.org/c/dev)
+
+## What you'll be working on
+
+In our experience it's better for applicants to work on an assortment of bite-sized tasks rather than one large project stretching across several months. Therefore we prefer to start with a small and well documented project before we assign you to new tasks tailored to your interests & skillset.
+
+For your first contribution (required before applying) we recommend extending one of these plugins:
+
+### Ruby - New chat provider
+
+https://meta.discourse.org/t/adding-a-new-provider-to-discourse-chat-integration/68156
+
+Pending providers open for contribution are [listed here](https://meta.discourse.org/t/chatroom-integration-plugin-discourse-chat-integration/66522). Stride, Microsoft Teams, Basecamp, IRC Cloud and Flock.
+
+### Ruby - New backup provider
+
+https://meta.discourse.org/t/synchronizer-base-for-any-backup-provider/68018
+
+See the TODO section for pending providers open for contribution. We recommend looking at the [Google Drive extension](https://github.com/berlindiamonds/discourse-sync-to-googledrive) to learn how to extend the synchronizer base.
 
 ## [Schedule](https://www.outreachy.org/apply/project-selection/)
 
