@@ -1,7 +1,5 @@
 ## About Outreachy
 
-**IMPORTANT NOTE:** Due to limited mentoring slots, we will not be participating in Outreachy for the summer of 2018. We will however be participating in Outreachy Winter 2018, so please check back here then! For this summer we strongly recommend you read up on GSoC and RGSoC and apply to work on Discourse through these programs.
-
 Participants of Outreachy work with an open source organization (in our case Discourse) on a 3 month programming project. It’s similar to events like [Google Summer of Code](https://summerofcode.withgoogle.com/), however the aim of Outreachy is to provide a collaborative environment in which newcomers from underrepresented backgrounds get an opportunity to learn from and contribute to FOSS by doing paid, full-time work.
 
 > Participation is open internationally to all women (cis and trans), trans men, and genderqueer people. Additionally, it's open to residents and nationals of the United States of any gender who are Black/African American, Hispanic/Latino, American Indian, Alaska Native, Native Hawaiian, or Pacific Islander.
@@ -40,12 +38,11 @@ Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working 
 
 In short, just start hacking on small things that you find interesting, and feel free to ask any questions in [#dev](https://meta.discourse.org/c/dev)
 
-## Schedule
+## [Schedule](https://www.outreachy.org/apply/project-selection/)
 
-- September 7 - application period opens
-- October 23 - contributions and applications are due
-- November 9 - interns announced
-- December 5, 2017 to March 5, 2018 - internship period.
+- March 22, 2018 - Application deadline. Last day to finish any contributions to internship projects. Applications who made a contribution must submit the rest of their project application by this date.
+- April 23, 2018 - Accepted interns announced on the alums page at 4pm UTC
+- May 14, 2018 to Aug. 14, 2018	Internships period
 
 ## How to apply and application tips
 
