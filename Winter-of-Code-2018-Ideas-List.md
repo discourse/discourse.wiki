@@ -85,11 +85,9 @@ For a private conversation with mentors, send an email to team@discourse.org.
 
 Tasks that involve a lot of user experience work, and will benefit from some prior UX experience as some tasks require further specification.
 
-- https://meta.discourse.org/t/search-bar-disappears-on-ipad-in-long-topics/55583 (good warmup task)
 - https://meta.discourse.org/t/warn-staff-when-action-will-override-site-restriction/57521
 - https://meta.discourse.org/t/quick-access-to-bookmarks-and-messages-on-user-menu/32787
 - https://meta.discourse.org/t/more-informative-onebox-for-forum-categories-and-tags/55455
-- https://meta.discourse.org/t/menu-toggle-for-different-reply-modes/58133
 
 For a private conversation with mentors, send an email to team@discourse.org.
 
@@ -101,16 +99,5 @@ Anything that touches on email.
 - https://meta.discourse.org/t/possibility-to-configure-sitesetting-notification-email-from-env-variable/50087
 - https://meta.discourse.org/t/hide-reply-button-in-emails-if-you-dont-have-permission/44211
 - https://meta.discourse.org/t/duplicate-mails-when-to-ing-two-email-addresses/45090
-
-For a private conversation with mentors, send an email to team@discourse.org.
-
-## Search Bundle
-
-Search all the things.
-
-- https://meta.discourse.org/t/search-via-api-results/14645
-- https://meta.discourse.org/t/allow-to-order-search-results-by-the-topic-creation-date/38544
-- https://meta.discourse.org/t/feature-request-add-includes-image-to-the-advanced-search-options/54103
-- https://meta.discourse.org/t/does-multiple-tag-search-support-and-vs-or/56041
 
 For a private conversation with mentors, send an email to team@discourse.org.
