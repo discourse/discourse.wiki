@@ -101,8 +101,6 @@ Our primary means of communication is our very own Discourse forum, but you will
 
 # Form 2 - UX
 
-****
-
 **Short title:**
 
 Improve Discourse UX
@@ -197,8 +195,6 @@ Our primary means of communication is our very own Discourse forum, but you will
 ---
 
 # Form 3 - Email
-
-****
 
 **Short title:**
 
