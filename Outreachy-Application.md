@@ -105,7 +105,7 @@ Our primary means of communication is our very own Discourse forum, but you will
 
 **Short title:**
 
-Improve Discourse User Data
+Improve Discourse UX
 
 **Approved license:** CHECK
 
@@ -202,7 +202,7 @@ Our primary means of communication is our very own Discourse forum, but you will
 
 **Short title:**
 
-Improve Discourse User Data
+Improve Discourse Email Handling
 
 **Approved license:** CHECK
 
