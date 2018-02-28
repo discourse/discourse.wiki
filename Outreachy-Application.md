@@ -48,7 +48,7 @@ Tasks that involve authentication and user data.
 
 **Contribution tasks:**
 
-### **Recommended reading before applying**
+## **Recommended reading before applying**
 
 Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working together, the sooner we can get on the same page the better!
 
@@ -68,19 +68,19 @@ Yes, it's a fair amount of material, but if we're gonna spend 3 months+ working 
 
 Feel free to ask any questions in [#dev](https://meta.discourse.org/c/dev) or email us directly at [team@discourse.org](mailto:team@discourse.org).
 
-### **What you'll be working on**
+## **What you'll be working on**
 
 In our experience it's better for applicants to work on an assortment of bite-sized tasks rather than one large project stretching across several months. Therefore we prefer to start with a small and well documented project before we assign you to new tasks tailored to your interests & skillset.
 
 For your first contribution (required before applying) we recommend extending one of these plugins:
 
-#### Ruby - New chat provider
+### Ruby - New chat provider
 
 [https://meta.discourse.org/t/adding-a-new-provider-to-discourse-chat-integration/68156](https://meta.discourse.org/t/adding-a-new-provider-to-discourse-chat-integration/68156)
 
 Pending providers open for contribution are [listed here](https://meta.discourse.org/t/chatroom-integration-plugin-discourse-chat-integration/66522). Stride, Microsoft Teams, Basecamp, IRC Cloud and Flock.
 
-#### Ruby - New backup provider
+### Ruby - New backup provider
 
 [https://meta.discourse.org/t/synchronizer-base-for-any-backup-provider/68018](https://meta.discourse.org/t/synchronizer-base-for-any-backup-provider/68018)
 
