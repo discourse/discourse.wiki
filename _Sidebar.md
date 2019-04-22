@@ -1,3 +1,3 @@
+* [Google Season of Docs 2019: Ideas List](https://github.com/discourse/discourse/wiki/Google-Season-of-Docs-2019:-Ideas-List)
 * [Outreachy](https://github.com/discourse/discourse/wiki/Outreachy)
-* [Ideas List](https://github.com/discourse/discourse/wiki/Winter-of-Code-2018-Ideas-List)
 * [Contact](https://github.com/discourse/discourse/wiki/Contact)
