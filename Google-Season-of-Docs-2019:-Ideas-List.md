@@ -2,7 +2,7 @@
 Discourse is the 100% open source discussion platform built for the next decade of the Internet. Use it as a mailing list, discussion forum, long-form chat room, and more! 
 
 - Main Repository: https://github.com/discourse/discourse
-- Announcement for GSoD '19: 
+- Announcement for GSoD '19: https://twitter.com/discourse/status/1120370088253591560
 
 # Ideas List
 
