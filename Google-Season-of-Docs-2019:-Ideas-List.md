@@ -1,12 +1,10 @@
-# Discourse
-
+# [Discourse](https://discourse.org/)
 Discourse is the 100% open source discussion platform built for the next decade of the Internet. Use it as a mailing list, discussion forum, long-form chat room, and more! 
 
-**Main Repository:** https://github.com/discourse/discourse
-**Website:** https://discourse.org/
-**Announcement Link:** 
+- Main Repository: https://github.com/discourse/discourse
+- Announcement for GSoD '19: 
 
-# Ideas
+# Ideas List
 
 ### 1. Restructure docs by mode of writing
 
