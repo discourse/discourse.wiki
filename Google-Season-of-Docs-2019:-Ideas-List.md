@@ -20,7 +20,7 @@ This work will involve:
 
 ### 2. Process our #faq-material backlog
 
-We have a big backlog of topics marked as [#faq-material](https://meta.discourse.org/tags/faq-material) and [#faq-material-review](https://meta.discourse.org/tags/faq-material-review), meaning the topic matter at hand is so ubiquitous that it really ought to be elevated to documentation status.
+We have a big backlog of topics marked as [#faq-material](https://meta.discourse.org/tags/faq-material) meaning the topic matter at hand is so ubiquitous that it really ought to be elevated to documentation status.
 
 * Clean-write a large amount of backlog topics
 * Search for and identify other faq-friendly items.
